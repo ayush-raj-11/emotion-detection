@@ -1,0 +1,7 @@
+Flask==3.0.0
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.12.0
+vaderSentiment==3.3.2
+numexpr==2.10.2
+numexpr==2.10.2
